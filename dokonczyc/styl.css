@@ -1,0 +1,47 @@
+body { 
+    font-family: 'Century Gothic', sans-serif;
+    text-align: center;
+    background-color: #fce4ec;
+}
+
+header, footer { 
+    background-color: #880e4f;
+    color: white;
+    padding: 10px;
+    letter-spacing: 20px;
+}
+
+section#left {
+    width:50%;
+    height:600px;
+    float: left;
+    overflow:auto;
+}
+
+section#right {
+    background-color: #880e4f;
+    color: white;
+    width: 40%;
+    height: 500px;
+    margin: 35px;
+    box-shadow: 10px 10px 15px dimgray;
+    float: right;
+}
+
+table { 
+    margin:auto;
+    width: 70%
+}
+
+input, li, ul, button { 
+    margin: 5px;
+    width: 70%
+}
+
+tr:hover {
+    background-color: #f8bbd0;
+}
+
+footer {
+    clear: both;
+}
